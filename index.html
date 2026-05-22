@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineVows - Premium Cinematic Wedding Video Templates & LUTs</title>
+  <meta name="description" content="Unlock high-end, luxury wedding video templates, LUTs, titles, and transitions for Premiere Pro, After Effects, DaVinci Resolve, and Final Cut Pro. Built for cinematic wedding videographers.">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body>
+
+  <!-- Ambient Light Effects (Cinematic Flares) -->
+  <div class="ambient-glow"></div>
+  <div class="ambient-glow-2"></div>
+
+  <!-- FIXED GLASSMORPHIC NAVBAR -->
+  <header class="main-header">
+    <div class="container header-container">
+      <a href="#" class="logo" data-view-trigger="home">
+        Cine<span>Vows</span>.
+      </a>
+      
+      <nav>
+        <ul class="nav-menu">
+          <li><a class="nav-link active" data-view-trigger="home">Home</a></li>
+          <li><a class="nav-link" data-view-trigger="catalog">Browse Templates</a></li>
+          <li><a class="nav-link" data-view-trigger="pricing">Membership plans</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Developer Admin Portal Shortcut -->
+        <a class="btn-nav-admin" data-view-trigger="admin" title="Manage your uploaded templates">
+          <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1.1em" width="1.1em" xmlns="http://www.w3.org/2000/svg" style="margin-right: 2px;">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+          Creator Portal
+        </a>
+        <button class="btn-nav-subscribe" id="nav-btn-subscribe">Unlock Catalog</button>
+      </div>
+
+      <button class="mobile-nav-toggle" aria-label="Toggle navigation Menu" onclick="CineVowsApp.switchView('catalog')">
+        <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- MAIN MULTI-VIEW WORKSPACE CONTAINER -->
+  <main class="main-content">
+
+    <!-- ======================================================================= -->
+    <!-- 1. LANDING / HOME VIEW                                                  -->
+    <!-- ======================================================================= -->
+    <section class="page-view active" id="home-view">
+      <div class="hero-section">
+        <div class="container">
+          <div class="hero-tag">EXCLUSIVE WEDDING PRESETS</div>
+          <h1 class="hero-title">
+            Crafting Unforgettable <span>Wedding Stories</span>. One Frame at a Time.
+          </h1>
+          <p class="hero-description">
+            Access an elite, curated collection of video templates, professional LUTs, slideshow matrices, and transition packages designed exclusively to elevate your cinematic wedding edits.
+          </p>
+          <div class="hero-ctas">
+            <button class="btn-primary" onclick="CineVowsApp.switchView('catalog')">
+              Explore Templates
+              <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1.1em" width="1.1em" xmlns="http://www.w3.org/2000/svg">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+            <button class="btn-secondary" onclick="CineVowsApp.switchView('pricing')">
+              Pricing Plans
+            </button>
+          </div>
+        </div>
+
+        <!-- Infinite Loop Slider Preview -->
+        <div class="featured-slider-container">
+          <div class="slider-track">
+            <!-- Slide set 1 -->
+            <div style="width: 280px; aspect-ratio: 16/9; border-radius: 12px; overflow:hidden; border: 1px solid var(--border-glass);">
+              <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=60&w=350" style="width:100%; height:100%; object-fit:cover;" alt="Golden hour couples shot" />
+            </div>
+            <div style="width: 280px; aspect-ratio: 16/9; border-radius: 12px; overflow:hidden; border: 1px solid var(--border-glass);">
+              <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&q=60&w=350" style="width:100%; height:100%; object-fit:cover;" alt="Vintage film dance" />
+            </div>
+            <div style="width: 280px; aspect-ratio: 16/9; border-radius: 12px; overflow:hidden; border: 1px solid var(--border-glass);">
+              <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&q=60&w=350" style="width:100%; height:100%; object-fit:cover;" alt="Forest walking couple" />
+            </div>
+            <div style="width: 280px; aspect-ratio: 16/9; border-radius: 12px; overflow:hidden; border: 1px solid var(--border-glass);">
+              <img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&fit=crop&q=60&w=350" style="width:100%; height:100%; object-fit:cover;" alt="Bride portrait" />
+            </div>
+            <div style="width: 280px; aspect-ratio: 16/9; border-radius: 12px; overflow:hidden; border: 1px solid var(--border-glass);">
+              <img src="https://images.unsplash.com/photo-1519225495810-7517c2445cd7?auto=format&fit=crop&q=60&w=350" style="width:100%; height:100%; object-fit:cover;" alt="Wedding rings detail" />
+            </div>
+            <!-- Slide set 2 (duplication for infinite loop seamlessly) -->
+            <div style="width: 280px; aspect-ratio: 16/9; border-radius: 12px; overflow:hidden; border: 1px solid var(--border-glass);">
+              <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=60&w=350" style="width:100%; height:100%; object-fit:cover;" alt="Golden hour couples shot duplicate" />
+            </div>
+            <div style="width: 280px; aspect-ratio: 16/9; border-radius: 12px; overflow:hidden; border: 1px solid var(--border-glass);">
+              <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&q=60&w=350" style="width:100%; height:100%; object-fit:cover;" alt="Vintage film dance duplicate" />
+            </div>
+            <div style="width: 280px; aspect-ratio: 16/9; border-radius: 12px; overflow:hidden; border: 1px solid var(--border-glass);">
+              <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&q=60&w=350" style="width:100%; height:100%; object-fit:cover;" alt="Forest walking couple duplicate" />
+            </div>
+            <div style="width: 280px; aspect-ratio: 16/9; border-radius: 12px; overflow:hidden; border: 1px solid var(--border-glass);">
+              <img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&fit=crop&q=60&w=350" style="width:100%; height:100%; object-fit:cover;" alt="Bride portrait duplicate" />
+            </div>
+            <div style="width: 280px; aspect-ratio: 16/9; border-radius: 12px; overflow:hidden; border: 1px solid var(--border-glass);">
+              <img src="https://images.unsplash.com/photo-1519225495810-7517c2445cd7?auto=format&fit=crop&q=60&w=350" style="width:100%; height:100%; object-fit:cover;" alt="Wedding rings duplicate" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Core Features Pillars Section -->
+      <div class="features-section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Engineered to Perfect Your Timeline</h2>
+            <p class="section-subtitle">Speed up your post-production workflow and deliver premium cinematic masterpieces to couples.</p>
+          </div>
+          <div class="features-grid">
+            <div class="feature-card">
+              <div class="feature-icon-wrapper">
+                <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="2em" width="2em" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M23 7l-7 5 7 5V7z"></path>
+                  <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+                </svg>
+              </div>
+              <h3>Cinematic Previews</h3>
+              <p>Hover over cards to see live looping simulations immediately. Expand into the high-end media player to critique technical grades frame-by-frame.</p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon-wrapper">
+                <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="2em" width="2em" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect>
+                  <line x1="7" y1="2" x2="7" y2="22"></line>
+                  <line x1="17" y1="2" x2="17" y2="22"></line>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <line x1="2" y1="7" x2="7" y2="7"></line>
+                  <line x1="2" y1="17" x2="7" y2="17"></line>
+                  <line x1="17" y1="17" x2="22" y2="17"></line>
+                  <line x1="17" y1="7" x2="22" y2="7"></line>
+                </svg>
+              </div>
+              <h3>Multi-Editor Assets</h3>
+              <p>Supports fully editable master file configurations optimized for Premiere Pro, After Effects, DaVinci Resolve, and Final Cut Pro timelines.</p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon-wrapper">
+                <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="2em" width="2em" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </div>
+              <h3>Commercial Licenses</h3>
+              <p>All active memberships include complete commercial licensing rights. Use templates on infinite commercial wedding releases, film entries, and social edits.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- 2. LIVE CATALOG / EXPLORE VIEW                                          -->
+    <!-- ======================================================================= -->
+    <section class="page-view" id="catalog-view">
+      <div class="container">
+        <div class="catalog-layout">
+          
+          <!-- Filter Sidebar Sidebar -->
+          <aside class="filter-sidebar">
+            <!-- Software filter group -->
+            <div class="filter-group" data-filter-group="software">
+              <h3>Compatible Software</h3>
+              <div class="filter-options">
+                <button class="filter-btn active" data-filter-value="all">All Editors <span class="filter-count">0</span></button>
+                <button class="filter-btn" data-filter-value="pr">Premiere Pro <span class="filter-count">0</span></button>
+                <button class="filter-btn" data-filter-value="ae">After Effects <span class="filter-count">0</span></button>
+                <button class="filter-btn" data-filter-value="dr">DaVinci Resolve <span class="filter-count">0</span></button>
+                <button class="filter-btn" data-filter-value="fcp">Final Cut Pro <span class="filter-count">0</span></button>
+              </div>
+            </div>
+
+            <!-- Styles filter group -->
+            <div class="filter-group" data-filter-group="style">
+              <h3>Aesthetic Styles</h3>
+              <div class="filter-options">
+                <button class="filter-btn active" data-filter-value="all">All Styles <span class="filter-count">0</span></button>
+                <button class="filter-btn" data-filter-value="cinematic">Cinematic <span class="filter-count">0</span></button>
+                <button class="filter-btn" data-filter-value="vintage">Vintage Film <span class="filter-count">0</span></button>
+                <button class="filter-btn" data-filter-value="boho">Moody Boho <span class="filter-count">0</span></button>
+                <button class="filter-btn" data-filter-value="minimal">Minimal Modern <span class="filter-count">0</span></button>
+                <button class="filter-btn" data-filter-value="modern">High Fashion <span class="filter-count">0</span></button>
+              </div>
+            </div>
+
+            <!-- Asset Type filter group -->
+            <div class="filter-group" data-filter-group="type">
+              <h3>Asset Categories</h3>
+              <div class="filter-options">
+                <button class="filter-btn active" data-filter-value="all">All Categories <span class="filter-count">0</span></button>
+                <button class="filter-btn" data-filter-value="titles">Title Suites <span class="filter-count">0</span></button>
+                <button class="filter-btn" data-filter-value="transitions">Transitions <span class="filter-count">0</span></button>
+                <button class="filter-btn" data-filter-value="luts">LUT Packages <span class="filter-count">0</span></button>
+                <button class="filter-btn" data-filter-value="slideshows">Slideshows <span class="filter-count">0</span></button>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Catalog Contents Layout -->
+          <div class="catalog-main">
+            <!-- Search bar -->
+            <div class="search-bar-container">
+              <input type="text" id="catalog-search-input" class="search-input" placeholder="Search templates by title or description details...">
+              <span class="search-icon">
+                <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+              </span>
+              <button id="catalog-search-clear" class="search-clear">
+                <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                  <line x1="18" y1="6" x2="6" y2="18"></line>
+                  <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+              </button>
+            </div>
+
+            <!-- Dynamic grid listing -->
+            <div class="templates-grid" id="catalog-templates-grid">
+              <!-- Rendered dynamically via App.js -->
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- 3. PRICING & SUBSCRIPTIONS VIEW                                         -->
+    <!-- ======================================================================= -->
+    <section class="page-view" id="pricing-view">
+      <div class="container pricing-section">
+        <div class="section-header">
+          <h1 class="section-title">Get Unlimited Cinematic Access</h1>
+          <p class="section-subtitle">Unlock full, high-fidelity catalog downloads with zero licensing restrictions. Cancel anytime.</p>
+        </div>
+
+        <!-- Monthly / Yearly Switch Toggle -->
+        <div class="billing-toggle-container">
+          <span class="billing-toggle-label active" data-billing-cycle="monthly">Monthly Billing</span>
+          <span class="billing-toggle-label" data-billing-cycle="yearly">
+            Yearly Billing
+            <span class="yearly-badge">Save 30%</span>
+          </span>
+        </div>
+
+        <!-- Plan Grid Cards -->
+        <div class="pricing-grid">
+          <!-- Starter free trial -->
+          <div class="pricing-card">
+            <h3 class="pricing-tier">Starter Trial</h3>
+            <p class="pricing-desc">Explore the architecture, test preview LUT profiles, and check timeline rendering.</p>
+            <div class="pricing-price" id="price-starter">Free</div>
+            
+            <ul class="pricing-features-list">
+              <li>
+                <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z"></path>
+                </svg>
+                Access to standard templates
+              </li>
+              <li>
+                <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z"></path>
+                </svg>
+                3 mock downloads total
+              </li>
+              <li>
+                <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z"></path>
+                </svg>
+                Standard HD resolution (1080p)
+              </li>
+              <li style="text-decoration: line-through; opacity: 0.5;">
+                No commercial distribution rights
+              </li>
+            </ul>
+
+            <button class="btn-secondary pricing-card-btn" onclick="CineVowsApp.openCheckout('starter')">
+              Start Free Trial
+            </button>
+          </div>
+
+          <!-- Creator Pro -->
+          <div class="pricing-card premium">
+            <h3 class="pricing-tier">Creator Pro</h3>
+            <p class="pricing-desc">The ultimate plan for professional wedding filmmakers looking to maximize timeline output.</p>
+            <div class="pricing-price" id="price-pro">$29<span>/mo</span></div>
+
+            <ul class="pricing-features-list">
+              <li>
+                <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z"></path>
+                </svg>
+                <strong>Unlimited catalog downloads</strong>
+              </li>
+              <li>
+                <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z"></path>
+                </svg>
+                Access all 4K UHD Master configurations
+              </li>
+              <li>
+                <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z"></path>
+                </svg>
+                Full commercial distribution licensing
+              </li>
+              <li>
+                <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z"></path>
+                </svg>
+                New custom assets added weekly
+              </li>
+            </ul>
+
+            <button class="btn-primary pricing-card-btn" onclick="CineVowsApp.openCheckout('pro')">
+              Activate Pro Plan
+            </button>
+          </div>
+
+          <!-- Production agency -->
+          <div class="pricing-card">
+            <h3 class="pricing-tier">Production Agency</h3>
+            <p class="pricing-desc">Tailored for large photography agencies and multi-editor studio teams.</p>
+            <div class="pricing-price" id="price-agency">$69<span>/mo</span></div>
+
+            <ul class="pricing-features-list">
+              <li>
+                <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z"></path>
+                </svg>
+                Up to 5 active editor seats
+              </li>
+              <li>
+                <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z"></path>
+                </svg>
+                Raw timeline source project files
+              </li>
+              <li>
+                <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z"></path>
+                </svg>
+                Priority request consulting queue
+              </li>
+              <li>
+                <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z"></path>
+                </svg>
+                Dedicated license manager support
+              </li>
+            </ul>
+
+            <button class="btn-secondary pricing-card-btn" onclick="CineVowsApp.openCheckout('agency')">
+              Activate Agency Plan
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- 4. CREATOR ADMIN UPLOAD PORTAL                                          -->
+    <!-- ======================================================================= -->
+    <section class="page-view" id="admin-view">
+      <div class="container admin-layout">
+        
+        <div class="admin-header-row">
+          <div class="admin-title-col">
+            <h1>Creator Administration</h1>
+            <p>Publish premium wedding video templates directly to your storefront catalog.</p>
+          </div>
+        </div>
+
+        <!-- Dashboard Metrics Summary Panel -->
+        <div class="admin-stats-grid">
+          <div class="stat-box">
+            <span class="stat-icon">
+              <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+            </span>
+            <div class="stat-info">
+              <span class="stat-num" id="stat-total-templates">0</span>
+              <span class="stat-label">Total Assets</span>
+            </div>
+          </div>
+          <div class="stat-box">
+            <span class="stat-icon">
+              <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+            </span>
+            <div class="stat-info">
+              <span class="stat-num" id="stat-total-downloads">0</span>
+              <span class="stat-label">Downloads</span>
+            </div>
+          </div>
+          <div class="stat-box">
+            <span class="stat-icon">
+              <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </span>
+            <div class="stat-info">
+              <span class="stat-num">4,812</span>
+              <span class="stat-label">Community Subs</span>
+            </div>
+          </div>
+          <div class="stat-box">
+            <span class="stat-icon" style="color: var(--accent-green); border-color: rgba(52, 211, 153, 0.2);">
+              <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                <line x1="12" y1="1" x2="12" y2="23"></line>
+                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+              </svg>
+            </span>
+            <div class="stat-info">
+              <span class="stat-num">$14,830</span>
+              <span class="stat-label">Monthly Rev</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Main Admin Workspace Layout Grid -->
+        <div class="admin-main-grid">
+          
+          <!-- Upload Form Panel -->
+          <div class="admin-card">
+            <h2>Add New Video Template</h2>
+            <form class="admin-form" id="admin-upload-form">
+              <div class="form-group">
+                <label for="form-title">Template Title *</label>
+                <input type="text" id="form-title" class="form-input" placeholder="e.g. Dreamy Sunburst Lenses Light Leaks" required>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="form-software">Compatible Software *</label>
+                  <select id="form-software" class="form-input">
+                    <option value="pr">Adobe Premiere Pro</option>
+                    <option value="ae">Adobe After Effects</option>
+                    <option value="dr" selected>DaVinci Resolve</option>
+                    <option value="fcp">Final Cut Pro</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="form-style">Aesthetic Style *</label>
+                  <select id="form-style" class="form-input">
+                    <option value="cinematic" selected>Cinematic</option>
+                    <option value="vintage">Vintage Film</option>
+                    <option value="boho">Moody Boho</option>
+                    <option value="minimal">Minimal Modern</option>
+                    <option value="modern">High Fashion Monochrome</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="form-type">Asset Category *</label>
+                  <select id="form-type" class="form-input">
+                    <option value="titles" selected>Title Suites</option>
+                    <option value="transitions">Transitions</option>
+                    <option value="luts">LUT Packages</option>
+                    <option value="slideshows">Slideshows</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="form-res">Resolution Specs</label>
+                  <input type="text" id="form-res" class="form-input" placeholder="e.g. 4K UHD (3840x2160)">
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="form-fps">Frame Rate Specs</label>
+                  <input type="text" id="form-fps" class="form-input" placeholder="e.g. 23.976 fps">
+                </div>
+                <div class="form-group">
+                  <label for="form-duration">Duration</label>
+                  <input type="text" id="form-duration" class="form-input" placeholder="e.g. 0:45">
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="form-ratio">Aspect Ratio</label>
+                  <input type="text" id="form-ratio" class="form-input" placeholder="e.g. 2.39:1 Cinematic">
+                </div>
+                <div style="display:none"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="form-desc">Detailed Description *</label>
+                <textarea id="form-desc" class="form-input" rows="4" placeholder="Describe the template properties, key features, and visual vibes in detail..." required></textarea>
+              </div>
+
+              <!-- Visual mock drag & drop uploads -->
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label>Thumbnail Cover Image</label>
+                  <div class="file-dropzone" id="dropzone-cover">
+                    <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1.5em" width="1.5em" xmlns="http://www.w3.org/2000/svg">
+                      <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                      <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                      <polyline points="21 15 16 10 5 21"></polyline>
+                    </svg>
+                    <span class="dropzone-title">Drag Cover or Click</span>
+                    <span class="dropzone-subtitle">JPG / PNG high-res mockups</span>
+                    <input type="file" id="admin-cover-input" accept="image/*" style="display:none;">
+                    
+                    <div class="file-selected-indicator" id="cover-selected-indicator">
+                      <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z"></path>
+                      </svg>
+                      <span id="cover-filename" style="font-size: 0.8rem; font-weight: 600; max-width: 90%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">Selected</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label>Video Loop Preview (.mp4)</label>
+                  <div class="file-dropzone" id="dropzone-video">
+                    <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1.5em" width="1.5em" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M23 7l-7 5 7 5V7z"></path>
+                      <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+                    </svg>
+                    <span class="dropzone-title">Drag MP4 or Click</span>
+                    <span class="dropzone-subtitle">Looping showcase mp4</span>
+                    <input type="file" id="admin-video-input" accept="video/mp4" style="display:none;">
+                    
+                    <div class="file-selected-indicator" id="video-selected-indicator">
+                      <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z"></path>
+                      </svg>
+                      <span id="video-filename" style="font-size: 0.8rem; font-weight: 600; max-width: 90%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">Selected</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Template Package Dropzone -->
+              <div class="form-group" style="margin-top: 1rem; margin-bottom: 1.5rem;">
+                <label>Template Source Package (.zip, .cube, etc.) *</label>
+                <div class="file-dropzone" id="dropzone-package" style="height: 100px;">
+                  <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1.5em" width="1.5em" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                    <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                    <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                  </svg>
+                  <span class="dropzone-title">Drag Source Package or Click</span>
+                  <span class="dropzone-subtitle">ZIP templates, LUT files, NLE projects</span>
+                  <input type="file" id="admin-package-input" accept=".zip,.cube,.prproj,.aep,.drp,.settings" style="display:none;">
+                  
+                  <div class="file-selected-indicator" id="package-selected-indicator">
+                    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z"></path>
+                    </svg>
+                    <span id="package-filename" style="font-size: 0.8rem; font-weight: 600; max-width: 90%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">Selected</span>
+                  </div>
+                </div>
+              </div>
+
+              <button type="submit" class="btn-primary btn-form-submit">
+                Publish Template to Catalog
+              </button>
+            </form>
+          </div>
+
+          <!-- Creator Uploaded templates list table sidebar -->
+          <div class="admin-right-panel">
+            <!-- Firebase Integration Settings Card -->
+            <div class="admin-card firebase-settings-card" style="margin-bottom: 1.5rem;">
+              <div class="card-header-toggle" onclick="CineVowsAdmin.toggleFirebaseSettings()" style="display:flex; justify-content:space-between; align-items:center; cursor:pointer; user-select:none;">
+                <h2 style="margin: 0; font-size: 1.25rem; display: flex; align-items: center; gap: 0.5rem; color: var(--text-primary);">
+                  <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1.1em" width="1.1em" xmlns="http://www.w3.org/2000/svg" style="color: #FFCA28;">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                  </svg>
+                  Firebase Storage Settings
+                </h2>
+                <span id="firebase-toggle-icon" style="transition: transform 0.3s ease; font-size: 0.8rem; color: var(--text-muted);">▼</span>
+              </div>
+              <div id="firebase-settings-body" style="max-height: 0px; overflow: hidden; transition: max-height 0.4s ease; margin-top: 0;">
+                <div style="padding-top: 1.25rem;">
+                  <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem; line-height: 1.4;">
+                    Connect your Firebase project to enable real file uploads for covers, previews, and templates. Leave fields blank to run in simulated mode.
+                  </p>
+                  <div class="form-group" style="margin-bottom: 0.75rem;">
+                    <label style="font-size: 0.75rem; color: var(--text-secondary); display: block; margin-bottom: 0.25rem;">API Key</label>
+                    <input type="password" id="fb-apiKey" class="form-input" style="padding: 0.5rem 0.75rem; font-size: 0.85rem;" placeholder="AIzaSy...">
+                  </div>
+                  <div class="form-group" style="margin-bottom: 0.75rem;">
+                    <label style="font-size: 0.75rem; color: var(--text-secondary); display: block; margin-bottom: 0.25rem;">Auth Domain</label>
+                    <input type="text" id="fb-authDomain" class="form-input" style="padding: 0.5rem 0.75rem; font-size: 0.85rem;" placeholder="your-app.firebaseapp.com">
+                  </div>
+                  <div class="form-group" style="margin-bottom: 0.75rem;">
+                    <label style="font-size: 0.75rem; color: var(--text-secondary); display: block; margin-bottom: 0.25rem;">Project ID</label>
+                    <input type="text" id="fb-projectId" class="form-input" style="padding: 0.5rem 0.75rem; font-size: 0.85rem;" placeholder="your-project-id">
+                  </div>
+                  <div class="form-group" style="margin-bottom: 1.25rem;">
+                    <label style="font-size: 0.75rem; color: var(--text-secondary); display: block; margin-bottom: 0.25rem;">Storage Bucket</label>
+                    <input type="text" id="fb-storageBucket" class="form-input" style="padding: 0.5rem 0.75rem; font-size: 0.85rem;" placeholder="your-project-id.appspot.com">
+                  </div>
+                  <button type="button" class="btn-primary" onclick="CineVowsAdmin.saveFirebaseConfig()" style="width: 100%; padding: 0.6rem; font-size: 0.9rem; justify-content: center; border-radius: 8px;">
+                    Save Storage Config
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="admin-card" style="flex:1;">
+              <h2>Your Uploaded templates</h2>
+              <div class="admin-uploads-list" id="admin-uploads-list">
+                <!-- Rendered dynamically via Admin.js -->
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================================================================= -->
+  <!-- 5. INTERACTIVE DETAILED LIGHTBOX MODAL                                 -->
+  <!-- ======================================================================= -->
+  <div class="lightbox-modal" id="lightbox-modal">
+    <div class="lightbox-container">
+      <button class="lightbox-close-btn" id="lightbox-close-btn" title="Close Lightbox">
+        <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1.2rem" width="1.2rem" xmlns="http://www.w3.org/2000/svg">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <!-- Lightbox left column: Video Player -->
+      <div class="lightbox-left">
+        <div class="custom-video-player" id="custom-video-player-wrapper">
+          <!-- Populated dynamically via App.js custom player -->
+        </div>
+      </div>
+
+      <!-- Lightbox right column: Information sheet -->
+      <div class="lightbox-right">
+        <div class="lightbox-subtitle-row">
+          <span class="software-badge pr" id="lightbox-software-badge">PR</span>
+        </div>
+        <h2 class="lightbox-title" id="lightbox-title">Template Title</h2>
+        <p class="lightbox-desc" id="lightbox-desc">Detailed template specifications go here.</p>
+        
+        <div class="lightbox-spec-sheet">
+          <div class="spec-grid">
+            <div class="spec-item">
+              <span class="spec-label">Resolution</span>
+              <span class="spec-val" id="lightbox-spec-res">4K UHD</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label">Frame Rate</span>
+              <span class="spec-val" id="lightbox-spec-fps">23.976 fps</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label">Software Compatibility</span>
+              <span class="spec-val" id="lightbox-spec-software">Premiere Pro 2021+</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label">Aspect Ratio</span>
+              <span class="spec-val" id="lightbox-spec-ratio">2.39:1 Cinematic</span>
+            </div>
+            <div class="spec-item" style="grid-column: 1 / -1; margin-top: 0.5rem; border-top: 1px solid var(--border-glass); padding-top: 0.5rem;">
+              <span class="spec-label">Duration/Package Details</span>
+              <span class="spec-val" id="lightbox-spec-duration">0:45 seconds</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lightbox-action-area" id="lightbox-action-area">
+          <!-- Rendered dynamically depending on subscription active state -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- 6. HIGH-FIDELITY SLIDE-OUT CHECKOUT DRAWER SHEET                       -->
+  <!-- ======================================================================= -->
+  <div class="checkout-overlay" id="checkout-overlay">
+    <div class="checkout-sheet">
+      <div class="checkout-header">
+        <h2 class="checkout-title">Securing Checkout</h2>
+        <button class="checkout-close" id="checkout-close" title="Close Checkout">
+          <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Checkout billing summary card -->
+      <div class="checkout-summary-box">
+        <div class="summary-row">
+          <span style="font-weight: 600;" id="checkout-item-title">PRO Plan Membership</span>
+          <span id="checkout-item-cycle">Billed Monthly</span>
+        </div>
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="checkout-subtotal">$29.00</span>
+        </div>
+        <div class="summary-row total">
+          <span>Total Today</span>
+          <span id="checkout-total">$29.00</span>
+        </div>
+      </div>
+
+      <!-- Secure checkout billing form -->
+      <form class="checkout-form" id="checkout-payment-form">
+        <div class="form-group">
+          <label for="card-email">Billing Email Address *</label>
+          <input type="email" id="card-email" class="form-input" placeholder="photographer@studio.com" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="card-name">Cardholder Name *</label>
+          <input type="text" id="card-name" class="form-input" placeholder="Alexander Vane" required>
+        </div>
+
+        <div class="form-group">
+          <label for="card-number">Card Information *</label>
+          <input type="text" id="card-number" class="form-input" placeholder="4111 2222 3333 4444" pattern="^[0-9\\s]{16,19}$" required>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="card-expiry">Expiry Date *</label>
+            <input type="text" id="card-expiry" class="form-input" placeholder="MM / YY" pattern="^(0[1-9]|1[0-2])\\/?([0-9]{2})$" required>
+          </div>
+          <div class="form-group">
+            <label for="card-cvv">Security Code (CVV) *</label>
+            <input type="password" id="card-cvv" class="form-input" placeholder="***" pattern="^[0-9]{3}$" required>
+          </div>
+        </div>
+
+        <div style="margin-top: 1rem; border-top: 1px solid var(--border-glass); padding-top: 1.5rem; text-align: center; color: var(--text-muted); font-size: 0.8rem; display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
+          <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1.2em" width="1.2em" xmlns="http://www.w3.org/2000/svg">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+          SSL Encrypted simulated connection. No real money processed.
+        </div>
+
+        <button type="submit" class="btn-primary btn-checkout-submit">
+          Securely Activate Membership
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- PREMIUM FOOTER -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>Cine<span>Vows</span>.</h3>
+          <p>The photographer and videographer community choice. Premium templates designed to craft masterclass wedding timelines with elegance.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-icon" aria-label="Instagram handle">
+              <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1.2em" width="1.2em" xmlns="http://www.w3.org/2000/svg">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="YouTube channel">
+              <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1.2em" width="1.2em" xmlns="http://www.w3.org/2000/svg">
+                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+              </svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Twitter platform">
+              <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1.2em" width="1.2em" xmlns="http://www.w3.org/2000/svg">
+                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore Platform</h4>
+          <ul>
+            <li><a onclick="CineVowsApp.switchView('catalog')">Latest Additions</a></li>
+            <li><a onclick="CineVowsApp.switchView('catalog'); CineVowsApp.selectedTypeFilter = 'luts'; CineVowsApp.renderCatalog();">LUT Packs</a></li>
+            <li><a onclick="CineVowsApp.switchView('catalog'); CineVowsApp.selectedTypeFilter = 'titles'; CineVowsApp.renderCatalog();">Title Suites</a></li>
+            <li><a onclick="CineVowsApp.switchView('catalog'); CineVowsApp.selectedTypeFilter = 'transitions'; CineVowsApp.renderCatalog();">Transitions Overlay</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Membership</h4>
+          <ul>
+            <li><a id="footer-subscribe-prompt" onclick="CineVowsApp.switchView('pricing')">Membership Pricing</a></li>
+            <li><a href="#" onclick="showToast('info', 'All templates include unlimited personal and agency commercial releases.')">License Agreement</a></li>
+            <li><a href="#" onclick="showToast('info', 'Contact our creator team at support@cinevows.com')">Support & FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Owner Management</h4>
+          <ul>
+            <li><a onclick="CineVowsApp.switchView('admin')">Creator Dashboard</a></li>
+            <li><a onclick="CineVowsApp.switchView('admin'); setTimeout(() => document.getElementById('form-title').focus(), 300);">Upload Video Preset</a></li>
+            <li><a href="#" onclick="if(confirm('Reset entire LocalStorage to factory defaults?')){localStorage.clear(); location.reload();}">Reset Catalog Data</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 CineVows Premium. Created for creative filmmakers.</p>
+        <div class="footer-bottom-links">
+          <a href="#" onclick="showToast('info', 'Simulated Privacy Policy')">Privacy Policy</a>
+          <a href="#" onclick="showToast('info', 'Simulated Terms of Service')">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- DYNAMIC UPLOAD PROGRESS MODAL -->
+  <div class="progress-overlay" id="upload-progress-overlay">
+    <div class="progress-card">
+      <h2 class="progress-title">Publishing Template</h2>
+      <p class="progress-subtitle">Uploading and securing digital assets to Firebase...</p>
+      
+      <div class="progress-items-container">
+        <!-- Cover Upload Progress -->
+        <div class="progress-item" id="prog-item-cover">
+          <div class="progress-item-header">
+            <span class="progress-item-name">Thumbnail Cover Image</span>
+            <span class="progress-item-pct" id="prog-cover-pct">0%</span>
+          </div>
+          <div class="progress-bar-track">
+            <div class="progress-bar-fill" id="prog-cover-fill"></div>
+          </div>
+        </div>
+        
+        <!-- Video Upload Progress -->
+        <div class="progress-item" id="prog-item-video">
+          <div class="progress-item-header">
+            <span class="progress-item-name">Video Showcase Loop (.mp4)</span>
+            <span class="progress-item-pct" id="prog-video-pct">0%</span>
+          </div>
+          <div class="progress-bar-track">
+            <div class="progress-bar-fill" id="prog-video-fill"></div>
+          </div>
+        </div>
+        
+        <!-- Source Package Upload Progress -->
+        <div class="progress-item" id="prog-item-package">
+          <div class="progress-item-header">
+            <span class="progress-item-name">Template Source File (.zip, .cube)</span>
+            <span class="progress-item-pct" id="prog-package-pct">0%</span>
+          </div>
+          <div class="progress-bar-track">
+            <div class="progress-bar-fill" id="prog-package-fill"></div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="progress-status-footer" id="progress-status-footer">
+        Initializing file stream connection...
+      </div>
+    </div>
+  </div>
+
+  <!-- DYNAMIC TOAST CONTAINER -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Firebase SDK Compat -->
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-storage-compat.js"></script>
+
+  <!-- Javascript Logic Files -->
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/admin.js"></script>
+  <script src="assets/js/app.js"></script>
+
+</body>
+</html>
